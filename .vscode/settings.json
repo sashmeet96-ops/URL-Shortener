@@ -1,0 +1,4 @@
+{
+    "appService.defaultWebAppToDeploy": "/subscriptions/f9d03d3d-1435-4f3c-a0f3-849b561be6f1/resourceGroups/tiny-shortener-rg/providers/Microsoft.Web/sites/tiny-url-ashmeet",
+    "appService.deploySubpath": "."
+}
